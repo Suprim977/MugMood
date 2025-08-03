@@ -1,0 +1,49 @@
+{
+  "project_info": {
+    "project_number": "287136342304",
+    "firebase_url": "https://mugmood-87004-default-rtdb.firebaseio.com",
+    "project_id": "mugmood-87004",
+    "storage_bucket": "mugmood-87004.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:287136342304:android:94097a9af5ca40f74ef745",
+        "android_client_info": {
+          "package_name": "com.example.mugmood"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDWLrM4OX9T7SJeHGeM4dGX64s8m_zPNGI"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:287136342304:android:2e71a01699de01574ef745",
+        "android_client_info": {
+          "package_name": "com.mugmood.app"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDWLrM4OX9T7SJeHGeM4dGX64s8m_zPNGI"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
